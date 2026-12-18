@@ -1,0 +1,10 @@
+{
+  "name": "tailwindcss-canonicalize-repro",
+  "private": true,
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "tailwindcss": "4.3.5"
+  }
+}
